@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting…</title>
+
+  <!-- Redirect with JavaScript, keeping any ?query and #hash -->
+  <script>
+    window.location.replace("./groom/" + window.location.search + window.location.hash);
+  </script>
+
+  <!-- Fallback if JavaScript is disabled -->
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=./groom/">
+  </noscript>
+</head>
+<body>
+  <p>If you are not redirected, <a href="./groom/">click here</a>.</p>
+</body>
+</html>
